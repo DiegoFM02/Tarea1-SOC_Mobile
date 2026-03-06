@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_input" android:title="Reporte" android:icon="@android:drawable/ic_menu_edit" />
+    <item android:id="@+id/nav_buttons" android:title="Acciones" android:icon="@android:drawable/ic_menu_send" />
+    <item android:id="@+id/nav_select" android:title="Filtros" android:icon="@android:drawable/ic_menu_preferences" />
+    <item android:id="@+id/nav_list" android:title="Logs" android:icon="@android:drawable/ic_menu_agenda" />
+    <item android:id="@+id/nav_info" android:title="Estado" android:icon="@android:drawable/ic_menu_info_details" />
+</menu>
